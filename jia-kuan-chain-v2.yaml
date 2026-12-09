@@ -1,0 +1,524 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: CF前端01
+  type: vless
+  server: 185.65.151.81
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端02
+  type: vless
+  server: 122.10.119.252
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端03
+  type: vless
+  server: 85.121.245.205
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端04
+  type: vless
+  server: 43.161.253.137
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端05
+  type: vless
+  server: 18.182.63.120
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端06
+  type: vless
+  server: 109.107.140.90
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端07
+  type: vless
+  server: 3.112.67.101
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端08
+  type: vless
+  server: 52.193.226.127
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端09
+  type: vless
+  server: 185.132.125.163
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端10
+  type: vless
+  server: 23.131.24.172
+  port: 8443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端11
+  type: vless
+  server: 139.162.41.109
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端12
+  type: vless
+  server: 143.42.66.91
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端13
+  type: vless
+  server: 139.59.104.158
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端14
+  type: vless
+  server: 94.237.66.99
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端15
+  type: vless
+  server: 43.156.116.194
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端16
+  type: vless
+  server: 188.166.247.45
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端17
+  type: vless
+  server: 140.245.107.0
+  port: 8443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端18
+  type: vless
+  server: 54.116.249.102
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端19
+  type: vless
+  server: 76.13.188.13
+  port: 8443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端20
+  type: vless
+  server: 47.83.139.13
+  port: 8443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端21
+  type: vless
+  server: 47.250.81.46
+  port: 2087
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端22
+  type: vless
+  server: 43.174.195.1
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端23
+  type: vless
+  server: 140.245.65.122
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端24
+  type: vless
+  server: 111.125.75.92
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: CF前端25
+  type: vless
+  server: 163.61.74.121
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
+- name: US-z9x2q7w-01
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7173
+  username: 06H523AA5H32KFUF264MPJOCKB6BIBR64D47QG2L1V4PE2OM1O28MMG77S
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  dialer-proxy: CF最快
+- name: US-k4m8v1p-22
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7137
+  username: 06H5K0KF7OQ7G13DUK1SG1KT6BP8CIS98KOQPH94RKS58SQ2195T33RTQ8
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  dialer-proxy: CF最快
+- name: US-t6n3b9s-33
+  type: http
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7119
+  username: 06H5K2C6EQUJ1IO28M2ALF8T4GD80VM420CVKBN4T1QS7FFI82G06VNV1C
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-0.bringyour.com
+  dialer-proxy: CF最快
+- name: US-q1w8e5r-44
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7143
+  username: 06H5K4SK808CAKM873FB6U98ME4GNBBBRHIB6I41ODDU3DPQ095B1IDSVO
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  dialer-proxy: CF最快
+- name: US-h7j2d4f-55
+  type: http
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7155
+  username: 06H5M8P7GRVC32GDI314I7NELNMH9HOEI9QH2AAMLJIVILH692BQ3L253S
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-0.bringyour.com
+  dialer-proxy: CF最快
+- name: US-v3c6x9z-66
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7155
+  username: 06H5DKMC6L13J5H4NR694O8KU7NS7F7LFE40FFHDHQ5PTE34SKTMLMO4N8
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  dialer-proxy: CF最快
+- name: US-m2p8q4w-7777
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7155
+  username: 06H5GB00VL5C36BPDG43OCMR5ADGGB2AS962Q7QIG8G5SFPKMRO1IP3C20
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: CF最快
+- name: US-p8a1s5d-888888
+  type: http
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7161
+  username: 06H5K4GOV6V7HTVTGQ75TL9OJFD23DQ0EKSBIDCPB7P70FMLLNVDBPPK84
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-0.bringyour.com
+  dialer-proxy: CF最快
+- name: US-r7t3k9n-999999
+  type: http
+  server: by-us-fmt-5-edge-7.bringyour.com
+  port: 7143
+  username: 06H5K2TJ1N9NLQVPH0SVD8FA6IKTICRTILOLO15EPSCLRO680N9IM3D558
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-7.bringyour.com
+  dialer-proxy: CF最快
+- name: US-s5d8f2j-000000
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7125
+  username: 06H5K23GK6V031HCGTGMN02Q623R74S27JK2V61D6C0TLPAK6N2TREB8VC
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: CF最快
+- name: US-w9x4m6v-11111
+  type: http
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7119
+  username: 06H5K5HP97QC5S90CG0TH0C6N9C2DGHB2ANO6A0HVSTKK8THAC4E64GTAG
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-3.bringyour.com
+  dialer-proxy: CF最快
+- name: SG-q8w2e9r-vercel
+  type: vless
+  server: 13.214.151.103
+  port: 3000
+  uuid: eb365b0b-70d4-4e14-a94d-6b7ea0d68ca8
+  tls: false
+  udp: false
+  network: ws
+  ws-opts:
+    path: /eb365b0b
+    headers:
+      Host: 13.214.151.103
+- name: US-b3n7q1z-120
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7155
+  username: 06H5K72HES9RP164HF6MHCVOH5OH0MV9MDP0DH5E4MCSRU2DNVFPOG512C
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  dialer-proxy: CF最快
+proxy-groups:
+- name: CF最快
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - CF前端01
+  - CF前端02
+  - CF前端03
+  - CF前端04
+  - CF前端05
+  - CF前端06
+  - CF前端07
+  - CF前端08
+  - CF前端09
+  - CF前端10
+  - CF前端11
+  - CF前端12
+  - CF前端13
+  - CF前端14
+  - CF前端15
+  - CF前端16
+  - CF前端17
+  - CF前端18
+  - CF前端19
+  - CF前端20
+  - CF前端21
+  - CF前端22
+  - CF前端23
+  - CF前端24
+  - CF前端25
+- name: zzt9
+  type: select
+  proxies:
+  - US-z9x2q7w-01
+  - US-k4m8v1p-22
+  - US-t6n3b9s-33
+  - US-q1w8e5r-44
+  - US-h7j2d4f-55
+  - US-v3c6x9z-66
+  - US-m2p8q4w-7777
+  - US-p8a1s5d-888888
+  - US-r7t3k9n-999999
+  - US-s5d8f2j-000000
+  - US-w9x4m6v-11111
+  - US-b3n7q1z-120
+  - SG-q8w2e9r-vercel
+rules:
+- MATCH,zzt9
