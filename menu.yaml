@@ -364,21 +364,21 @@ proxies:
   dialer-proxy: CF最快
 - name: US-k4m8v1p-22
   type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7137
-  username: 06H5K0KF7OQ7G13DUK1SG1KT6BP8CIS98KOQPH94RKS58SQ2195T33RTQ8
+  server: by-us-fmt-5-edge-7.bringyour.com
+  port: 7161
+  username: 06H6D4C88B12JV1PKRCNOJBOGIT6V5FVJJ4HS01Q15CDJT466V5JSGL1H4
   password: "x"
   tls: true
-  sni: by-us-fmt-5-edge-1.bringyour.com
+  sni: by-us-fmt-5-edge-7.bringyour.com
   dialer-proxy: CF最快
 - name: US-t6n3b9s-33
   type: http
-  server: by-us-fmt-5-edge-0.bringyour.com
-  port: 7119
-  username: 06H5K2C6EQUJ1IO28M2ALF8T4GD80VM420CVKBN4T1QS7FFI82G06VNV1C
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7143
+  username: 06H6COKF0QOR0M2VD33RCNJCU3SSJ4MM9FBE0JEVCMMGAM4466K6H69S5O
   password: "x"
   tls: true
-  sni: by-us-fmt-5-edge-0.bringyour.com
+  sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: CF最快
 - name: US-q1w8e5r-44
   type: http
@@ -391,36 +391,36 @@ proxies:
   dialer-proxy: CF最快
 - name: US-h7j2d4f-55
   type: http
-  server: by-us-fmt-5-edge-0.bringyour.com
-  port: 7131
-  username: 06H5OHB2S50KIMLEGNULQHIRJ3T40JSN80AIFMFMGHPCILTTHS2FLSQBPK
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7143
+  username: 06H6D4OT9F9U9AG8Q2GCCENKHB9DJQBO9IAV04CDKBC2O201HQJT143VNS
   password: "x"
   tls: true
-  sni: by-us-fmt-5-edge-0.bringyour.com
+  sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: CF最快
 - name: US-v3c6x9z-66
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
   port: 7155
-  username: 06H5DKMC6L13J5H4NR694O8KU7NS7F7LFE40FFHDHQ5PTE34SKTMLMO4N8
+  username: 06H6CP21SKS9ALMTF5BSR7U9K856JSM4ME8GSLIUOHNF63PA01CAU6KC5K
   password: "x"
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: CF最快
 - name: US-m2p8q4w-7777
   type: http
-  server: by-us-fmt-5-edge-4.bringyour.com
+  server: by-us-fmt-5-edge-0.bringyour.com
   port: 7155
-  username: 06H5GB00VL5C36BPDG43OCMR5ADGGB2AS962Q7QIG8G5SFPKMRO1IP3C20
+  username: 06H6COCSUVDM2GRHPUAJ7GH85M8DPC9CBN68FQJH589IDA1MGU9SASJOVG
   password: "x"
   tls: true
-  sni: by-us-fmt-5-edge-4.bringyour.com
+  sni: by-us-fmt-5-edge-0.bringyour.com
   dialer-proxy: CF最快
 - name: US-p8a1s5d-888888
   type: http
   server: by-us-fmt-5-edge-0.bringyour.com
-  port: 7161
-  username: 06H5K4GOV6V7HTVTGQ75TL9OJFD23DQ0EKSBIDCPB7P70FMLLNVDBPPK84
+  port: 7155
+  username: 06H6CPFNRGNMC9GN34KVFCVT332CVMBRIRR1JJVIMSS0B2TPNKLOII86NS
   password: "x"
   tls: true
   sni: by-us-fmt-5-edge-0.bringyour.com
@@ -429,7 +429,7 @@ proxies:
   type: http
   server: by-us-fmt-5-edge-7.bringyour.com
   port: 7143
-  username: 06H5K2TJ1N9NLQVPH0SVD8FA6IKTICRTILOLO15EPSCLRO680N9IM3D558
+  username: 06H6I8D058FJG80N6HQACTO31LOPE7RPKKMOL54L29QQNAGE6AMGVPA3VC
   password: "x"
   tls: true
   sni: by-us-fmt-5-edge-7.bringyour.com
@@ -437,20 +437,20 @@ proxies:
 - name: US-s5d8f2j-000000
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
-  port: 7125
-  username: 06H5K23GK6V031HCGTGMN02Q623R74S27JK2V61D6C0TLPAK6N2TREB8VC
+  port: 7161
+  username: 06H6D55RKT7MT59KUCKCEOICOO360GKAUG8RK6VHRG9NSCVT9RL1L7QBSC
   password: "x"
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: CF最快
 - name: US-w9x4m6v-11111
   type: http
-  server: by-us-fmt-5-edge-3.bringyour.com
-  port: 7119
-  username: 06H5K5HP97QC5S90CG0TH0C6N9C2DGHB2ANO6A0HVSTKK8THAC4E64GTAG
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7149
+  username: 06H6CQ707NQLTI05KPNU6HMHPTIEKNPH7A47K0I7B5CJ87DVG1K65SDV40
   password: "x"
   tls: true
-  sni: by-us-fmt-5-edge-3.bringyour.com
+  sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: CF最快
 - name: SG-q8w2e9r-vercel
   type: vless
@@ -480,12 +480,57 @@ proxies:
       Host: 13.214.151.103
 - name: US-b3n7q1z-120
   type: http
-  server: by-us-fmt-5-edge-7.bringyour.com
-  port: 7119
-  username: 06H5OHIG7EH93QPFLQH89QI12ROOQD8MVO99V8RK37U5ROQUSCTGGIQ3CC
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7143
+  username: 06H6CQNKJMISGSC8K38TTHP8A585QAHOAVEH6GMIPGKB4LB3KD57Q0UC40
   password: "x"
   tls: true
-  sni: by-us-fmt-5-edge-7.bringyour.com
+  sni: by-us-fmt-5-edge-3.bringyour.com
+  dialer-proxy: CF最快
+- name: 住宅-m4wp55b-13
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7155
+  username: 06H6DMJOAL22MO4QVI3M3PN9VF6943TS351CN4US2PBMVICA0E68RRPO28
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  dialer-proxy: CF最快
+- name: 住宅-2145wcq-14
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7173
+  username: 06H6DMU747FVD337JU93CV1PV849Q3PFF4VQCONMSMU4GR4FJ1QU8H7V8S
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: CF最快
+- name: 住宅-vvvt4rz-15
+  type: http
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7143
+  username: 06H6DNB8O44TE0GIAROQDD74U8Q602SK2RQMVB2GIJLABTOQF99C1L8SQ8
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-0.bringyour.com
+  dialer-proxy: CF最快
+- name: 住宅-trek66o-16
+  type: http
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7143
+  username: 06H6DNQT0FHAQ4RAVJNSVUS3AHFVT9FASVOU9PLOVTHG0697LHENQSM2AG
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-0.bringyour.com
+  dialer-proxy: CF最快
+- name: 住宅-i8vqgsi-17
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7173
+  username: 06H6DOAOKEQGOGSCVBF0RMHAMD019BMHHMODN7N3TBJ3LPIIB0T18G2L10
+  password: "x"
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: CF最快
 proxy-groups:
 - name: CF最快
@@ -535,5 +580,10 @@ proxy-groups:
   - US-b3n7q1z-120
   - SG-q8w2e9r-vercel
   - SG-x7k2m9p-vercel-ip
+  - 住宅-m4wp55b-13
+  - 住宅-2145wcq-14
+  - 住宅-vvvt4rz-15
+  - 住宅-trek66o-16
+  - 住宅-i8vqgsi-17
 rules:
 - MATCH,zzt9
