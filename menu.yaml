@@ -443,14 +443,14 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: CF最快
-- name: 🇬🇧住宅-w9x4m6v-11111⚠️
+- name: 🇰🇷住宅-w9x4m6v-11111
   type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7149
-  username: 06H6CQ707NQLTI05KPNU6HMHPTIEKNPH7A47K0I7B5CJ87DVG1K65SDV40
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7119
+  username: 06H7BVL8IJJBDO1EHCKDU0PKCKP00MNIHG4HH2CD22VJPE57OB39GENM3S
   password: x
   tls: true
-  sni: by-us-fmt-5-edge-1.bringyour.com
+  sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: CF最快
 - name: 🇷🇴住宅-b3n7q1z-120
   type: http
@@ -603,7 +603,7 @@ proxy-groups:
   - 🇰🇷住宅-p8a1s5d-888888⚠️
   - 🇨🇱住宅-r7t3k9n-999999⚠️
   - 🇻🇳住宅-s5d8f2j-000000
-  - 🇬🇧住宅-w9x4m6v-11111⚠️
+  - 🇰🇷住宅-w9x4m6v-11111
   - 🇷🇴住宅-b3n7q1z-120
   - 🇬🇧住宅-m4wp55b-13
   - 🇬🇧住宅-2145wcq-14
