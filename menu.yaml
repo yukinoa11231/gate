@@ -559,6 +559,56 @@ proxies:
     path: /eb365b0b
     headers:
       Host: 13.214.151.103
+- name: 🇺🇸住宅-mwbrjtw-21
+  type: http
+  server: by-us-fmt-5-edge-7.bringyour.com
+  port: 7137
+  username: 06H7C5IIRA159IR5V3U3T8S6S0IS0L57B06GM2RUE6FH8G847T1BPDST4G
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-7.bringyour.com
+  dialer-proxy: CF最快
+
+- name: 🇺🇸住宅-o3dwxpv-22
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7143
+  username: 06H7C5T30G0U4R1FN6JP5LOVO77LR6QSL21HOU2JKMP53U1794ANMG1140
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: CF最快
+
+- name: 🇺🇸住宅-bsmcbhj-23
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7119
+  username: 06H7C686EQ8P8R2SQH63NCA9F6U1NHP9MAD7RKGDD4ERKEBJPD2K6HR5EG
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: CF最快
+
+- name: 🇺🇸住宅-3e75yxe-24
+  type: http
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7149
+  username: 06H7C6IHH4PB1P1L7BQQ0FEB4RC9B8SF4SV9BT72I2PR611CR8BJ1PF6PC
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-0.bringyour.com
+  dialer-proxy: CF最快
+
+- name: 🇺🇸住宅-s83bc0u-25
+  type: http
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7149
+  username: 06H7C6VRO27IIS1586TD0UEM6JR3M4Q09VT9HVCTREN0PNJTHHU0KM3I9G
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-3.bringyour.com
+  dialer-proxy: CF最快
+
 proxy-groups:
 - name: CF最快
   type: url-test
@@ -613,6 +663,11 @@ proxy-groups:
   - 🇰🇷住宅-ga11hxq-18
   - 🇩🇪住宅-gc6dli3-19
   - 🇰🇷住宅-w5a4uoz-20
+  - 🇺🇸住宅-mwbrjtw-21
+  - 🇺🇸住宅-o3dwxpv-22
+  - 🇺🇸住宅-bsmcbhj-23
+  - 🇺🇸住宅-3e75yxe-24
+  - 🇺🇸住宅-s83bc0u-25
   - SG-q8w2e9r-vercel
   - SG-x7k2m9p-vercel-ip
 rules:
