@@ -506,14 +506,14 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: CF最快
-- name: 🇺🇸住宅-ga11hxq-18
+- name: 🇰🇷住宅-ga11hxq-18
   type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7161
-  username: 06H6V92VONJRL6CTCQHL873RRLKTMQ3MDG8EKJUA3DR9CE8APRN9FUKLJS
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7143
+  username: 06H7C2BO5MIA7GJ369AISLQ72LTFIK16R595087V4USHPVMESGK2L5BQ6S
   password: x
   tls: true
-  sni: by-us-fmt-5-edge-1.bringyour.com
+  sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: CF最快
 - name: 🇩🇪住宅-gc6dli3-19
   type: http
@@ -610,7 +610,7 @@ proxy-groups:
   - 🇵🇭住宅-vvvt4rz-15⚠️
   - 🇹🇼住宅-trek66o-16⚠️
   - 🇵🇭住宅-i8vqgsi-17
-  - 🇺🇸住宅-ga11hxq-18
+  - 🇰🇷住宅-ga11hxq-18
   - 🇩🇪住宅-gc6dli3-19
   - 🇰🇷住宅-w5a4uoz-20
   - SG-q8w2e9r-vercel
