@@ -361,7 +361,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-0.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇺🇦住宅-k4m8v1p-22
   type: http
   server: by-us-fmt-5-edge-7.bringyour.com
@@ -370,7 +370,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-7.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇵🇭住宅-t6n3b9s-33
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -379,7 +379,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇺🇸住宅-q1w8e5r-44
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -388,7 +388,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇪🇸住宅-h7j2d4f-55
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -397,7 +397,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇸🇦住宅-v3c6x9z-66
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -406,7 +406,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇺🇸住宅-m2p8q4w-7777
   type: http
   server: by-us-fmt-5-edge-3.bringyour.com
@@ -415,7 +415,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-3.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇰🇷住宅-p8a1s5d-888888⚠️
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -424,7 +424,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇨🇱住宅-r7t3k9n-999999⚠️
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -433,7 +433,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇻🇳住宅-s5d8f2j-000000
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -442,7 +442,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇰🇷住宅-w9x4m6v-11111
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -451,7 +451,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇷🇴住宅-b3n7q1z-120
   type: http
   server: by-us-fmt-5-edge-3.bringyour.com
@@ -460,7 +460,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-3.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇬🇧住宅-m4wp55b-13
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -469,7 +469,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇬🇧住宅-2145wcq-14
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -478,7 +478,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇵🇭住宅-vvvt4rz-15⚠️
   type: http
   server: by-us-fmt-5-edge-0.bringyour.com
@@ -487,7 +487,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-0.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇹🇼住宅-trek66o-16⚠️
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -496,7 +496,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇵🇭住宅-i8vqgsi-17
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -505,7 +505,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇰🇷住宅-ga11hxq-18
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -514,7 +514,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇩🇪住宅-gc6dli3-19
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -523,7 +523,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: 🇰🇷住宅-w5a4uoz-20
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
@@ -532,7 +532,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: SG-q8w2e9r-vercel
   type: vless
   server: deploy-vercel-omega-umber.vercel.app
@@ -567,7 +567,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-7.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 
 - name: 🇺🇸住宅-o3dwxpv-22
   type: http
@@ -577,7 +577,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 
 - name: 🇺🇸住宅-bsmcbhj-23
   type: http
@@ -587,7 +587,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 
 - name: 🇺🇸住宅-3e75yxe-24
   type: http
@@ -597,7 +597,7 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-0.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 
 - name: 🇺🇸住宅-s83bc0u-25
   type: http
@@ -607,7 +607,1207 @@ proxies:
   password: x
   tls: true
   sni: by-us-fmt-5-edge-3.bringyour.com
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
+
+- name: TG中转001
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转002
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转003
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转004
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转005
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转006
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转007
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转008
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转009
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转010
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: u1axbejw0k
+  password: Aa123456
+  udp: false
+
+- name: TG中转011
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转012
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转013
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转014
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转015
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转016
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转017
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转018
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转019
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转020
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: u2eb0qo0wh
+  password: Aa123456
+  udp: false
+
+- name: TG中转021
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转022
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转023
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转024
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转025
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转026
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转027
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转028
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转029
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转030
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: u2mu4kw9kv
+  password: Aa123456
+  udp: false
+
+- name: TG中转031
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转032
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转033
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转034
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转035
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转036
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转037
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转038
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转039
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转040
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: u39f92ylcr
+  password: Aa123456
+  udp: false
+
+- name: TG中转041
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转042
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转043
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转044
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转045
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转046
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转047
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转048
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转049
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转050
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: u3goc76nj2
+  password: Aa123456
+  udp: false
+
+- name: TG中转051
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转052
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转053
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转054
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转055
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转056
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转057
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转058
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转059
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转060
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: u475w0bqi6
+  password: Aa123456
+  udp: false
+
+- name: TG中转061
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转062
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转063
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转064
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转065
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转066
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转067
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转068
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转069
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转070
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: uflokpgt5h
+  password: Aa123456
+  udp: false
+
+- name: TG中转071
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转072
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转073
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转074
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转075
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转076
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转077
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转078
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转079
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转080
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: ufw2quvuic
+  password: Aa123456
+  udp: false
+
+- name: TG中转081
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转082
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转083
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转084
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转085
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转086
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转087
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转088
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转089
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转090
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: ul45i1gx2r
+  password: Aa123456
+  udp: false
+
+- name: TG中转091
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转092
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转093
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转094
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转095
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转096
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转097
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转098
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转099
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转100
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: uovbgr8qm7
+  password: Aa123456
+  udp: false
+
+- name: TG中转101
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转102
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转103
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转104
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转105
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转106
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转107
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转108
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转109
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转110
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: up9re2tw6u
+  password: Aa123456
+  udp: false
+
+- name: TG中转111
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转112
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转113
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转114
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转115
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转116
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转117
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转118
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转119
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转120
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: uqpg5n1bmj
+  password: Aa123456
+  udp: false
+
+- name: TG中转121
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转122
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转123
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转124
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转125
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转126
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转127
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转128
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转129
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转130
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: utzat9vfyx
+  password: Aa123456
+  udp: false
+
+- name: TG中转131
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转132
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转133
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转134
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转135
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转136
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转137
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转138
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转139
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转140
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: ux061ic4lz
+  password: Aa123456
+  udp: false
+
+- name: TG中转141
+  type: socks5
+  server: 70.39.205.33
+  port: 8445
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转142
+  type: socks5
+  server: 70.39.205.33
+  port: 8446
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转143
+  type: socks5
+  server: 154.222.16.174
+  port: 8445
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转144
+  type: socks5
+  server: 154.222.16.174
+  port: 8446
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转145
+  type: socks5
+  server: 154.201.68.233
+  port: 8445
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转146
+  type: socks5
+  server: 154.201.68.233
+  port: 8446
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转147
+  type: socks5
+  server: 103.85.226.78
+  port: 8445
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转148
+  type: socks5
+  server: 103.85.226.78
+  port: 8446
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转149
+  type: socks5
+  server: 154.201.68.162
+  port: 8445
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
+
+- name: TG中转150
+  type: socks5
+  server: 154.201.68.162
+  port: 8446
+  username: uyx6fopin5
+  password: Aa123456
+  udp: false
 
 proxy-groups:
 - name: CF最快
@@ -640,6 +1840,166 @@ proxy-groups:
   - CF前端23
   - CF前端24
   - CF前端25
+- name: TG最快
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - TG中转001
+  - TG中转002
+  - TG中转003
+  - TG中转004
+  - TG中转005
+  - TG中转006
+  - TG中转007
+  - TG中转008
+  - TG中转009
+  - TG中转010
+  - TG中转011
+  - TG中转012
+  - TG中转013
+  - TG中转014
+  - TG中转015
+  - TG中转016
+  - TG中转017
+  - TG中转018
+  - TG中转019
+  - TG中转020
+  - TG中转021
+  - TG中转022
+  - TG中转023
+  - TG中转024
+  - TG中转025
+  - TG中转026
+  - TG中转027
+  - TG中转028
+  - TG中转029
+  - TG中转030
+  - TG中转031
+  - TG中转032
+  - TG中转033
+  - TG中转034
+  - TG中转035
+  - TG中转036
+  - TG中转037
+  - TG中转038
+  - TG中转039
+  - TG中转040
+  - TG中转041
+  - TG中转042
+  - TG中转043
+  - TG中转044
+  - TG中转045
+  - TG中转046
+  - TG中转047
+  - TG中转048
+  - TG中转049
+  - TG中转050
+  - TG中转051
+  - TG中转052
+  - TG中转053
+  - TG中转054
+  - TG中转055
+  - TG中转056
+  - TG中转057
+  - TG中转058
+  - TG中转059
+  - TG中转060
+  - TG中转061
+  - TG中转062
+  - TG中转063
+  - TG中转064
+  - TG中转065
+  - TG中转066
+  - TG中转067
+  - TG中转068
+  - TG中转069
+  - TG中转070
+  - TG中转071
+  - TG中转072
+  - TG中转073
+  - TG中转074
+  - TG中转075
+  - TG中转076
+  - TG中转077
+  - TG中转078
+  - TG中转079
+  - TG中转080
+  - TG中转081
+  - TG中转082
+  - TG中转083
+  - TG中转084
+  - TG中转085
+  - TG中转086
+  - TG中转087
+  - TG中转088
+  - TG中转089
+  - TG中转090
+  - TG中转091
+  - TG中转092
+  - TG中转093
+  - TG中转094
+  - TG中转095
+  - TG中转096
+  - TG中转097
+  - TG中转098
+  - TG中转099
+  - TG中转100
+  - TG中转101
+  - TG中转102
+  - TG中转103
+  - TG中转104
+  - TG中转105
+  - TG中转106
+  - TG中转107
+  - TG中转108
+  - TG中转109
+  - TG中转110
+  - TG中转111
+  - TG中转112
+  - TG中转113
+  - TG中转114
+  - TG中转115
+  - TG中转116
+  - TG中转117
+  - TG中转118
+  - TG中转119
+  - TG中转120
+  - TG中转121
+  - TG中转122
+  - TG中转123
+  - TG中转124
+  - TG中转125
+  - TG中转126
+  - TG中转127
+  - TG中转128
+  - TG中转129
+  - TG中转130
+  - TG中转131
+  - TG中转132
+  - TG中转133
+  - TG中转134
+  - TG中转135
+  - TG中转136
+  - TG中转137
+  - TG中转138
+  - TG中转139
+  - TG中转140
+  - TG中转141
+  - TG中转142
+  - TG中转143
+  - TG中转144
+  - TG中转145
+  - TG中转146
+  - TG中转147
+  - TG中转148
+  - TG中转149
+  - TG中转150
+- name: 前端选择
+  type: select
+  proxies:
+  - TG最快
+  - CF最快
 - name: zzt9
   type: select
   proxies:
