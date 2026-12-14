@@ -353,6 +353,20 @@ proxies:
     path: /
     headers:
       Host: as-eak.pages.dev
+- name: CF域名前端
+  type: vless
+  server: as-eak.pages.dev
+  port: 443
+  uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  network: ws
+  tls: true
+  udp: false
+  servername: as-eak.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: as-eak.pages.dev
 - name: JP-01-laud-6f4d
   type: openvpn
   server: 115.179.206.241
@@ -520,7 +534,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: JP-02-vpn990731293-6d1b
   type: openvpn
   server: 125.215.109.217
@@ -688,7 +702,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: JP-03-pubvpn-218-cda4
   type: openvpn
   server: 219.100.37.187
@@ -856,7 +870,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: JP-04-pubvpn-165-5d48
   type: openvpn
   server: 219.100.37.127
@@ -1024,7 +1038,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: JP-05-pubvpn-184-94e0
   type: openvpn
   server: 219.100.37.162
@@ -1192,7 +1206,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: JP-06-pubvpn-189-56aa
   type: openvpn
   server: 219.100.37.180
@@ -1360,7 +1374,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: JP-07-pubvpn-111-a20c
   type: openvpn
   server: 219.100.37.59
@@ -1528,7 +1542,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: JP-08-pubvpn-261-1ff4
   type: openvpn
   server: 219.100.37.192
@@ -1696,7 +1710,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-01-vpn679130016-b29b
   type: openvpn
   server: 121.135.114.190
@@ -1864,7 +1878,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-02-vpn114805191-dbad
   type: openvpn
   server: 118.39.60.66
@@ -2032,7 +2046,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-03-vpn493271266-1726
   type: openvpn
   server: 218.148.204.145
@@ -2200,7 +2214,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-04-vpn107768805-1da6
   type: openvpn
   server: 221.146.158.71
@@ -2368,7 +2382,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-05-vpn326613844-26dd
   type: openvpn
   server: 218.153.203.214
@@ -2536,7 +2550,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-06-vpn434117392-79fc
   type: openvpn
   server: 119.207.13.123
@@ -2704,7 +2718,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-07-vpn607550686-c369
   type: openvpn
   server: 121.167.217.123
@@ -2872,7 +2886,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 - name: KR-08-vpn812357243-124a
   type: openvpn
   server: 222.99.195.19
@@ -3040,7 +3054,7 @@ proxies:
     -----END RSA PRIVATE KEY-----
 
     '
-  dialer-proxy: CF最快
+  dialer-proxy: 前端选择
 proxy-groups:
 - name: CF最快
   type: url-test
@@ -3072,6 +3086,17 @@ proxy-groups:
   - CF前端23
   - CF前端24
   - CF前端25
+- name: CF域名
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - CF域名前端
+- name: 前端选择
+  type: select
+  proxies:
+  - CF最快
+  - CF域名
 - name: 日韩家宽
   type: fallback
   url: http://www.gstatic.com/generate_204
