@@ -5,7 +5,7 @@ log-level: info
 proxies:
 - name: CF前端01
   type: vless
-  server: 185.65.151.81
+  server: 104.17.169.36
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -19,7 +19,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端02
   type: vless
-  server: 122.10.119.252
+  server: 172.66.133.233
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -33,7 +33,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端03
   type: vless
-  server: 85.121.245.205
+  server: 104.19.151.220
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -47,7 +47,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端04
   type: vless
-  server: 43.161.253.137
+  server: 104.17.124.212
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -61,7 +61,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端05
   type: vless
-  server: 18.182.63.120
+  server: 162.159.134.127
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -75,7 +75,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端06
   type: vless
-  server: 109.107.140.90
+  server: 104.18.16.150
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -89,7 +89,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端07
   type: vless
-  server: 3.112.67.101
+  server: 104.18.43.165
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -103,7 +103,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端08
   type: vless
-  server: 52.193.226.127
+  server: 104.18.36.116
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -117,7 +117,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端09
   type: vless
-  server: 185.132.125.163
+  server: 172.64.152.185
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -131,8 +131,8 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端10
   type: vless
-  server: 23.131.24.172
-  port: 8443
+  server: 172.64.158.139
+  port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
   tls: true
@@ -145,7 +145,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端11
   type: vless
-  server: 139.162.41.109
+  server: 172.64.159.137
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -159,7 +159,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端12
   type: vless
-  server: 143.42.66.91
+  server: 172.64.32.8
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -173,7 +173,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端13
   type: vless
-  server: 139.59.104.158
+  server: 172.64.32.9
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -187,7 +187,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端14
   type: vless
-  server: 94.237.66.99
+  server: 108.162.192.9
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -201,7 +201,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端15
   type: vless
-  server: 43.156.116.194
+  server: 108.162.192.1
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -215,7 +215,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端16
   type: vless
-  server: 188.166.247.45
+  server: 162.159.0.3
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -229,8 +229,8 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端17
   type: vless
-  server: 140.245.107.0
-  port: 8443
+  server: 162.159.0.2
+  port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
   tls: true
@@ -243,7 +243,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端18
   type: vless
-  server: 54.116.249.102
+  server: 172.64.229.61
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -257,8 +257,8 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端19
   type: vless
-  server: 76.13.188.13
-  port: 8443
+  server: 104.29.125.141
+  port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
   tls: true
@@ -271,8 +271,8 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端20
   type: vless
-  server: 47.83.139.13
-  port: 8443
+  server: 104.17.139.245
+  port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
   tls: true
@@ -285,8 +285,8 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端21
   type: vless
-  server: 47.250.81.46
-  port: 2087
+  server: 172.66.209.106
+  port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
   tls: true
@@ -299,7 +299,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端22
   type: vless
-  server: 43.174.195.1
+  server: 172.66.205.6
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -313,7 +313,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端23
   type: vless
-  server: 140.245.65.122
+  server: 162.159.160.13
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -327,7 +327,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端24
   type: vless
-  server: 111.125.75.92
+  server: 140.115.53.51
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -341,7 +341,7 @@ proxies:
       Host: as-eak.pages.dev
 - name: CF前端25
   type: vless
-  server: 163.61.74.121
+  server: 13.196.8.19
   port: 443
   uuid: 273e3ba1-ef63-47c1-88db-c368bf1e8736
   network: ws
@@ -425,14 +425,14 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: CF最快
-- name: 🇺🇸住宅-r7t3k9n-999999
+- name: 🇨🇱住宅-r7t3k9n-999999⚠️
   type: http
-  server: by-us-fmt-5-edge-4.bringyour.com
-  port: 7155
-  username: 06H6Q18FD9031F1GIFF979SND8I6M495EAJOMNKMGODUKCGI414CQML4KS
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7149
+  username: 06H7AO9HABBSBCG9T452MUH9RUFKPC830VRBL9BMFF3NEBEMUD32MDBOKK
   password: x
   tls: true
-  sni: by-us-fmt-5-edge-4.bringyour.com
+  sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: CF最快
 - name: 🇻🇳住宅-s5d8f2j-000000
   type: http
@@ -488,11 +488,11 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-0.bringyour.com
   dialer-proxy: CF最快
-- name: 🇵🇭住宅-trek66o-16
+- name: 🇹🇼住宅-trek66o-16⚠️
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7143
-  username: 06H70B729PMQMMJT08HE3378RSA2TGIE5GNUBVVO6F1D11UN6J4LF4AL6G
+  port: 7173
+  username: 06H7AOM7D03UQGCQG72VAVPKRNUPORJPU2VM27L19GK9M4G4TEA54P19D4
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
@@ -524,11 +524,11 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: CF最快
-- name: 🇧🇷住宅-w5a4uoz-20
+- name: 🇰🇷住宅-w5a4uoz-20
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7161
-  username: 06H6L70BIFBG9IB89J65OMFAUI14JVSV2T4ATKLAB37574NLL7N9RGU77C
+  port: 7143
+  username: 06H7APH7GBV7ERP43U72QMG9T62PHDSCVPLPCO0AMDMU0GP8HKKMP4QIUC
   password: x
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
@@ -601,18 +601,18 @@ proxy-groups:
   - 🇸🇦住宅-v3c6x9z-66
   - 🇺🇸住宅-m2p8q4w-7777
   - 🇰🇷住宅-p8a1s5d-888888⚠️
-  - 🇺🇸住宅-r7t3k9n-999999
+  - 🇨🇱住宅-r7t3k9n-999999⚠️
   - 🇻🇳住宅-s5d8f2j-000000
   - 🇬🇧住宅-w9x4m6v-11111⚠️
   - 🇷🇴住宅-b3n7q1z-120
   - 🇬🇧住宅-m4wp55b-13
   - 🇬🇧住宅-2145wcq-14
   - 🇵🇭住宅-vvvt4rz-15⚠️
-  - 🇵🇭住宅-trek66o-16
+  - 🇹🇼住宅-trek66o-16⚠️
   - 🇵🇭住宅-i8vqgsi-17
   - 🇺🇸住宅-ga11hxq-18
   - 🇩🇪住宅-gc6dli3-19
-  - 🇧🇷住宅-w5a4uoz-20
+  - 🇰🇷住宅-w5a4uoz-20
   - SG-q8w2e9r-vercel
   - SG-x7k2m9p-vercel-ip
 rules:
