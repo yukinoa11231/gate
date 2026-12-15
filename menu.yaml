@@ -470,23 +470,23 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: 前端选择
-- name: 🇨🇴住宅-2145wcq-14
+- name: 🇺🇸住宅-2145wcq-14
   type: http
-  server: by-us-fmt-5-edge-4.bringyour.com
-  port: 7167
-  username: 06H7JUJT4ENCRF127I5E19HBTB8G3DLQ5SNKB62AL81MBQUA781VFC6VF0
+  server: by-us-fmt-5-edge-7.bringyour.com
+  port: 7149
+  username: 06H7LOBEFHSR4UPBG2SDK7EGMAGILOK5901O1F71QFJ1IB1MLVL6OAI5BO
   password: x
   tls: true
-  sni: by-us-fmt-5-edge-4.bringyour.com
+  sni: by-us-fmt-5-edge-7.bringyour.com
   dialer-proxy: 前端选择
-- name: 🇺🇦住宅-vvvt4rz-15⭐
+- name: 🇺🇸住宅-vvvt4rz-15
   type: http
-  server: by-us-fmt-5-edge-4.bringyour.com
-  port: 7131
-  username: 06H7K7Q757IJNA7RL2MJ13I51IESGM25GOTAK8MBM00V9V9683SSBL9JB4
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7143
+  username: 06H7LOM5R4NO830KBQLU1Q72FRSGUTPA1MA6M2NH31FM7VQBKRH3V5HAPS
   password: x
   tls: true
-  sni: by-us-fmt-5-edge-4.bringyour.com
+  sni: by-us-fmt-5-edge-3.bringyour.com
   dialer-proxy: 前端选择
 - name: 🇹🇼住宅-trek66o-16⭐⚠️
   type: http
@@ -2066,8 +2066,8 @@ proxy-groups:
   - 🇰🇷住宅-w9x4m6v-11111
   - 🇺🇸住宅-b3n7q1z-120
   - 🇬🇧住宅-m4wp55b-13⭐
-  - 🇨🇴住宅-2145wcq-14
-  - 🇺🇦住宅-vvvt4rz-15⭐
+  - 🇺🇸住宅-2145wcq-14
+  - 🇺🇸住宅-vvvt4rz-15
   - 🇹🇼住宅-trek66o-16⭐⚠️
   - 🇵🇭住宅-i8vqgsi-17
   - 🇰🇷住宅-ga11hxq-18
