@@ -1,0 +1,246 @@
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+  - name: "CF借道🇭🇰香港HKT住宅1"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/hk"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇭🇰香港HKT住宅2"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/hk2"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇭🇰香港HKT住宅3"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/hk3"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇹🇼台北中华住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/tw"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇺🇸ATT住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/att"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇺🇸Charter住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/charter"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇰🇷KT住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/kr"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇰🇷SK住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/sk"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇫🇷Free住宅95分"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/fr"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇵🇱Netia住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/pl"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇯🇵GMO住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/jp"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇦🇺Symbio住宅"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/au"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇦🇺澳洲Mammoth"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-66-226-145-131"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇨🇭瑞士Infomaniak"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-84-234-17-132"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇨🇦加拿大"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-45-133-16-41"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇫🇮芬兰"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-141-0-184-108"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇬🇧英国IONOS"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-217-154-53-220"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇳🇱荷兰netcup"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-152-53-60-131"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+proxy-groups:
+  - name: CF借道
+    type: select
+    proxies:
+      - "CF借道🇭🇰香港HKT住宅1"
+      - "CF借道🇭🇰香港HKT住宅2"
+      - "CF借道🇭🇰香港HKT住宅3"
+      - "CF借道🇹🇼台北中华住宅"
+      - "CF借道🇺🇸ATT住宅"
+      - "CF借道🇺🇸Charter住宅"
+      - "CF借道🇰🇷KT住宅"
+      - "CF借道🇰🇷SK住宅"
+      - "CF借道🇫🇷Free住宅95分"
+      - "CF借道🇵🇱Netia住宅"
+      - "CF借道🇯🇵GMO住宅"
+      - "CF借道🇦🇺Symbio住宅"
+      - "CF借道🇦🇺澳洲Mammoth"
+      - "CF借道🇨🇭瑞士Infomaniak"
+      - "CF借道🇨🇦加拿大"
+      - "CF借道🇫🇮芬兰"
+      - "CF借道🇬🇧英国IONOS"
+      - "CF借道🇳🇱荷兰netcup"
+rules:
+  - MATCH,CF借道
