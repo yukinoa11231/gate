@@ -650,6 +650,11 @@ proxies:
   dialer-proxy: 前端选择
 
 - name: 🇺🇸住宅-1bdihs2-30
+    - 🇭🇰住宅-t105k8u-31✨
+    - 🇺🇸住宅-017jnzv-32
+    - 🇧🇪住宅-1n8azna-33✨
+    - 🇺🇸住宅-ybilffc-34✨
+    - 🇰🇷住宅-4cfc6t3-35✨
   type: http
   server: by-us-fmt-5-edge-0.bringyour.com
   port: 7143
@@ -1859,6 +1864,56 @@ proxies:
   password: Aa123456
   udp: false
 
+- name: 🇭🇰住宅-t105k8u-31✨
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7143
+  username: 06H7M8IDDU2OKFOTJPRB9G83TPILHAAM57EFVDD89U8DOK2T9EGE4NVJL0
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: 前端选择
+
+- name: 🇺🇸住宅-017jnzv-32
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7155
+  username: 06H7MHR6GKBDDQ2C5EKIGT82A0MRNV10T2DBJJ2214FIB1QK73UNI0FJH4
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: 前端选择
+
+- name: 🇧🇪住宅-1n8azna-33✨
+  type: http
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7161
+  username: 06H7MG12GM02NJF7C5F47S1415H494DFM7N3E4QHMSTGD8C20GI2OSD2T8
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-3.bringyour.com
+  dialer-proxy: 前端选择
+
+- name: 🇺🇸住宅-ybilffc-34✨
+  type: http
+  server: by-us-fmt-5-edge-1.bringyour.com
+  port: 7143
+  username: 06H7MBA19O2HOPV2JSB624CGI78SG3FSEBI6V20CLOCTCDO5B524BGLOLC
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-1.bringyour.com
+  dialer-proxy: 前端选择
+
+- name: 🇰🇷住宅-4cfc6t3-35✨
+  type: http
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7119
+  username: 06H7MC5NNADRMOMCIHHFO17IHPET8K5713MNVQFC49U524JGR1UU2C13OS
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-4.bringyour.com
+  dialer-proxy: 前端选择
+
 proxy-groups:
 - name: CF最快
   type: url-test
@@ -2083,6 +2138,11 @@ proxy-groups:
   - 🇺🇸住宅-o6bxppe-28⭐
   - 🇺🇸住宅-vepgz5z-29
   - 🇺🇸住宅-1bdihs2-30
+    - 🇭🇰住宅-t105k8u-31✨
+    - 🇺🇸住宅-017jnzv-32
+    - 🇧🇪住宅-1n8azna-33✨
+    - 🇺🇸住宅-ybilffc-34✨
+    - 🇰🇷住宅-4cfc6t3-35✨
   - SG-q8w2e9r-vercel
   - SG-x7k2m9p-vercel-ip
 rules:
