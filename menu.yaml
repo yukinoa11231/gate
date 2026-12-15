@@ -434,7 +434,7 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-0.bringyour.com
   dialer-proxy: 前端选择
-- name: 🇻🇳住宅-s5d8f2j-000000
+- name: 🇻🇳住宅-s5d8f2j-000000⭐
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
   port: 7161
@@ -461,7 +461,7 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-3.bringyour.com
   dialer-proxy: 前端选择
-- name: 🇬🇧住宅-m4wp55b-13
+- name: 🇬🇧住宅-m4wp55b-13⭐
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
   port: 7131
@@ -479,7 +479,7 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: 前端选择
-- name: 🇺🇦住宅-vvvt4rz-15
+- name: 🇺🇦住宅-vvvt4rz-15⭐
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
   port: 7131
@@ -488,7 +488,7 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: 前端选择
-- name: 🇹🇼住宅-trek66o-16⚠️
+- name: 🇹🇼住宅-trek66o-16⭐⚠️
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
   port: 7173
@@ -515,7 +515,7 @@ proxies:
   tls: true
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: 前端选择
-- name: 🇩🇪住宅-gc6dli3-19
+- name: 🇩🇪住宅-gc6dli3-19⭐
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
   port: 7131
@@ -559,7 +559,7 @@ proxies:
     path: /eb365b0b
     headers:
       Host: 13.214.151.103
-- name: 🇭🇰住宅-mwbrjtw-21⚠️
+- name: 🇭🇰住宅-mwbrjtw-21⭐⚠️
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
   port: 7167
@@ -609,7 +609,7 @@ proxies:
   sni: by-us-fmt-5-edge-7.bringyour.com
   dialer-proxy: 前端选择
 
-- name: 🇺🇸住宅-chtw6rr-26
+- name: 🇺🇸住宅-chtw6rr-26⭐
   type: http
   server: by-us-fmt-5-edge-4.bringyour.com
   port: 7155
@@ -619,7 +619,7 @@ proxies:
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: 前端选择
 
-- name: 🇺🇸住宅-wc6bsl9-27
+- name: 🇺🇸住宅-wc6bsl9-27⭐
   type: http
   server: by-us-fmt-5-edge-1.bringyour.com
   port: 7173
@@ -629,7 +629,7 @@ proxies:
   sni: by-us-fmt-5-edge-1.bringyour.com
   dialer-proxy: 前端选择
 
-- name: 🇺🇸住宅-o6bxppe-28
+- name: 🇺🇸住宅-o6bxppe-28⭐
   type: http
   server: by-us-fmt-5-edge-3.bringyour.com
   port: 7137
@@ -2062,25 +2062,25 @@ proxy-groups:
   - 🇺🇸住宅-m2p8q4w-7777
   - 🇰🇷住宅-p8a1s5d-888888⚠️
   - 🇱🇻住宅-r7t3k9n-999999
-  - 🇻🇳住宅-s5d8f2j-000000
+  - 🇻🇳住宅-s5d8f2j-000000⭐
   - 🇰🇷住宅-w9x4m6v-11111
   - 🇷🇴住宅-b3n7q1z-120
-  - 🇬🇧住宅-m4wp55b-13
+  - 🇬🇧住宅-m4wp55b-13⭐
   - 🇨🇴住宅-2145wcq-14
-  - 🇺🇦住宅-vvvt4rz-15
-  - 🇹🇼住宅-trek66o-16⚠️
+  - 🇺🇦住宅-vvvt4rz-15⭐
+  - 🇹🇼住宅-trek66o-16⭐⚠️
   - 🇵🇭住宅-i8vqgsi-17
   - 🇰🇷住宅-ga11hxq-18
-  - 🇩🇪住宅-gc6dli3-19
+  - 🇩🇪住宅-gc6dli3-19⭐
   - 🇰🇷住宅-w5a4uoz-20
-  - 🇭🇰住宅-mwbrjtw-21⚠️
+  - 🇭🇰住宅-mwbrjtw-21⭐⚠️
   - 🇺🇸住宅-o3dwxpv-22
   - 🇺🇸住宅-bsmcbhj-23
   - 🇲🇽住宅-3e75yxe-24
   - 🇺🇸住宅-s83bc0u-25
-  - 🇺🇸住宅-chtw6rr-26
-  - 🇺🇸住宅-wc6bsl9-27
-  - 🇺🇸住宅-o6bxppe-28
+  - 🇺🇸住宅-chtw6rr-26⭐
+  - 🇺🇸住宅-wc6bsl9-27⭐
+  - 🇺🇸住宅-o6bxppe-28⭐
   - 🇺🇸住宅-vepgz5z-29
   - 🇺🇸住宅-1bdihs2-30
   - SG-q8w2e9r-vercel
