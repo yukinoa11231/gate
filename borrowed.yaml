@@ -220,6 +220,78 @@ proxies:
       path: "/p-152-53-60-131"
       headers:
         Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇸🇬新加坡腾讯云"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-43-133-61-219"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇩🇪德国IONOS"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-194-164-192-16"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇸🇪瑞典GleSYS"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-37-252-9-236"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇱🇻拉脱维亚VEESP"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-188-253-22-211"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇮🇳印度德里"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-5-253-30-228"
+      headers:
+        Host: aikun-borrowed3.pages.dev
+  - name: "CF借道🇷🇺俄罗斯Selectel"
+    type: vless
+    server: aikun-borrowed3.pages.dev
+    port: 443
+    uuid: 0da82a9e-99bf-4f44-8d7c-0490126b3eb6
+    network: ws
+    tls: true
+    servername: aikun-borrowed3.pages.dev
+    ws-opts:
+      path: "/p-139-100-227-28"
+      headers:
+        Host: aikun-borrowed3.pages.dev
 proxy-groups:
   - name: CF借道
     type: select
@@ -242,5 +314,11 @@ proxy-groups:
       - "CF借道🇫🇮芬兰"
       - "CF借道🇬🇧英国IONOS"
       - "CF借道🇳🇱荷兰netcup"
+      - "CF借道🇸🇬新加坡腾讯云"
+      - "CF借道🇩🇪德国IONOS"
+      - "CF借道🇸🇪瑞典GleSYS"
+      - "CF借道🇱🇻拉脱维亚VEESP"
+      - "CF借道🇮🇳印度德里"
+      - "CF借道🇷🇺俄罗斯Selectel"
 rules:
   - MATCH,CF借道
