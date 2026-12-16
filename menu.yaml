@@ -656,7 +656,7 @@ proxies:
     - 🇺🇸住宅-ybilffc-34✨
     - 🇰🇷住宅-4cfc6t3-35✨
     - 🇺🇸住宅-myushjo-36
-    - 🇵🇭住宅-axwj3wu-37
+    - 🇵🇹住宅-axwj3wu-37✨
     - 🇸🇦住宅-vejmhgb-38✨
     - 🇺🇸住宅-9110826-39
     - 🇹🇼住宅-xdbnu19-40⭐✨
@@ -679,14 +679,14 @@ proxies:
   sni: by-us-fmt-5-edge-4.bringyour.com
   dialer-proxy: 前端选择
 
-- name: 🇵🇭住宅-axwj3wu-37
+- name: 🇵🇹住宅-axwj3wu-37✨
   type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7149
-  username: 06H7PARSFU5TIGUC373T6JF87O62J78KMQ84LIEMIG1F7GJ32V4723JUMC
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7161
+  username: 06H7PGF4F3DUAADMKDF0JKUT6T19LR8HO3Q2B0HPB1178UEN59IR0KI2EO
   password: x
   tls: true
-  sni: by-us-fmt-5-edge-1.bringyour.com
+  sni: by-us-fmt-5-edge-0.bringyour.com
   dialer-proxy: 前端选择
 
 - name: 🇸🇦住宅-vejmhgb-38✨
@@ -2199,7 +2199,7 @@ proxy-groups:
     - 🇺🇸住宅-ybilffc-34✨
     - 🇰🇷住宅-4cfc6t3-35✨
     - 🇺🇸住宅-myushjo-36
-    - 🇵🇭住宅-axwj3wu-37
+    - 🇵🇹住宅-axwj3wu-37✨
     - 🇸🇦住宅-vejmhgb-38✨
     - 🇺🇸住宅-9110826-39
     - 🇹🇼住宅-xdbnu19-40⭐✨
